@@ -4,3 +4,18 @@
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=()
   Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; img-src 'self' https://sautilink.com; font-src 'self' https://fonts.gstatic.com; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'
+
+/robots.txt
+  X-Robots-Tag: noindex
+
+/sitemap.xml
+  X-Robots-Tag: noindex
+
+/76663103a505a9803a1b233ecb971438a.txt
+  X-Robots-Tag: noindex
+
+/404.html
+  X-Robots-Tag: noindex, nofollow
+
+https://:version.:subdomain.workers.dev/*
+  X-Robots-Tag: noindex
